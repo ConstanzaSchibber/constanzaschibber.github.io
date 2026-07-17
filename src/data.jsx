@@ -21,7 +21,7 @@ export const PROFILE = {
 
 export const PROJECT = {
   product: "Lipstick Color Finder",
-  title: "Color search & discovery for lip products",
+  title: "Multimodal Search & Discovery for Makeup Products",
   links: {
     demo: "https://lipstickbycolor.github.io",
     about: "https://lipstickbycolor.github.io/about.html",
