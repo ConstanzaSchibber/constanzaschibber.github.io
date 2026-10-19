@@ -40,7 +40,7 @@ export default function Papers() {
               {PAPERS.map((p) => (
                 <li className="cpaper" key={p.title}>
                   <div className="cpaper-main">
-                    <a className="cpaper-title" href={p.pdf} target="_blank" rel="noreferrer" download onClick={() => track('click_paper_pdf')}>{p.title}</a>
+                    <a className="cpaper-title" href={p.pdf} target="_blank" rel="noreferrer" onClick={() => track('click_paper_pdf')}>{p.title}</a>
                     <div className="cpaper-meta"><em>{p.venue}</em> · {p.year}</div>
                     {p.methods ? (
                       <p className="cpaper-methods">
@@ -49,7 +49,7 @@ export default function Papers() {
                       </p>
                     ) : null}
                   </div>
-                  <a className="cpaper-pdf" href={p.pdf} target="_blank" rel="noreferrer" download
+                  <a className="cpaper-pdf" href={p.pdf} target="_blank" rel="noreferrer"
                      aria-hidden="true" tabIndex="-1"
                      onClick={() => track('click_paper_pdf')}>PDF <span className="arr">↓</span></a>
                 </li>
