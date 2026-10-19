@@ -51,7 +51,7 @@ export default function Papers() {
                   </div>
                   <a className="cpaper-pdf" href={p.pdf} target="_blank" rel="noreferrer"
                      aria-hidden="true" tabIndex="-1"
-                     onClick={() => track('click_paper_pdf')}>PDF <span className="arr">↓</span></a>
+                     onClick={() => track('click_paper_pdf')}>PDF <span className="arr">↗</span></a>
                 </li>
               ))}
             </ul>
