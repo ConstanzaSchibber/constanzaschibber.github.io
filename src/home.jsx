@@ -47,7 +47,7 @@ function Featured() {
         <span className="live-pill"><span className="live-dot"></span>Featured · Live</span>
         <ColorField count={132} />
         <div className="cfield-cap">
-          <span>9,000+ products</span>
+          <span>24,000+ products</span>
           <span>measured in CIELAB</span>
         </div>
       </div>
@@ -57,21 +57,22 @@ function Featured() {
         <p className="feature-desc">
           Lip colors are sold by evocative names and filed under a dozen broad groups, so
           finding one shade means scrolling past hundreds. I built an end-to-end ML pipeline
-          that reads the true color out of 9,000+ product images and makes the whole catalog
-          searchable by shade.
+          that reads the true color out of 24,000+ product images and makes the whole catalog
+          searchable by shade. The web app lets users search products by color, ranking results
+          by perceptual color similarity.
         </p>
         <div className="feature-metrics">
           <div>
-            <div className="feature-metric-n acc">1.56</div>
-            <div className="feature-metric-l">median ΔE between predicted and true color; under 2 is an imperceptible difference</div>
+            <div className="feature-metric-n acc">0.31</div>
+            <div className="feature-metric-l">Median ΔE across the validation set — under ~2.3 is imperceptible to the eye</div>
           </div>
           <div>
-            <div className="feature-metric-n">9,000+</div>
-            <div className="feature-metric-l">products searchable by color</div>
+            <div className="feature-metric-n">90.5%</div>
+            <div className="feature-metric-l">Of validation images within the ~2.3 ΔE just-noticeable threshold</div>
           </div>
           <div>
-            <div className="feature-metric-n">97%</div>
-            <div className="feature-metric-l">image-type classifier accuracy</div>
+            <div className="feature-metric-n">24,000+</div>
+            <div className="feature-metric-l">Products searchable by color</div>
           </div>
         </div>
         <div className="feature-cta">
