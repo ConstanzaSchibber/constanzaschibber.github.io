@@ -44,7 +44,7 @@ export const PAPERS = [
     year: "2025",
     title: "Can legislative majorities shape budgets? A comparative analysis of presidential systems in Latin America",
     venue: "Legislative Studies Quarterly",
-    methods: "Constructed novel outcome measure to assess policy change across countries; modeled success probabilities using a Bayesian hierarchical binomial model with varying intercepts and slopes across institutional groups; validated via cross-validation.",
+    methods: "Constructed novel outcome measure to assess policy change across countries; modeled success probabilities using a Bayesian hierarchical binomial model with varying intercepts and slopes to capture heterogeneous effects across institutional groups; validated via cross-validation.",
     models: ["Bayesian hierarchical binomial model"],
     pdf: "papers/LSQ12469_Final.pdf",
   },
