@@ -11,9 +11,10 @@ export const PROFILE = {
   },
   expertise: [
     "Bayesian & frequentist statistical modeling",
-    "Experimentation & causal inference",
-    "Machine learning",
+    "Measurement Science",
     "AI / LLM evaluation (human & automated)",
+    "Experimentation & causal inference",
+    "Machine Learning",
     "Survey science",
   ],
   toolkit: ["Python · R · SQL · Spark", "LLM APIs & evaluation frameworks", "Data & ML pipeline development"],
