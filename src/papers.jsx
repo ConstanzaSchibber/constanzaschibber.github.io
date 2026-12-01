@@ -2,6 +2,14 @@ import { PROFILE, PAPERS, TEACHING } from './data.jsx';
 
 const track = (e) => typeof gtag === 'function' && gtag('event', e);
 
+// Wrap each model name found in the text in a medium-weight <strong>.
+function withModels(text, models = []) {
+  if (!models.length) return text;
+  return text.split(new RegExp(`(${models.join("|")})`)).map((part, i) =>
+    models.includes(part) ? <strong key={i}>{part}</strong> : part
+  );
+}
+
 export default function Papers() {
   return (
     <div className="view section-anchor academic" id="academic">
@@ -45,7 +53,7 @@ export default function Papers() {
                     {p.methods ? (
                       <p className="cpaper-methods">
                         <span className="methods-tag">Data &amp; methods</span>
-                        {p.methods}
+                        {withModels(p.methods, p.models)}
                       </p>
                     ) : null}
                   </div>

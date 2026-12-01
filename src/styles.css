@@ -112,6 +112,7 @@ button { font: inherit; cursor: pointer; background: none; border: none; padding
 .cpaper-title:hover { color: var(--accent); }
 .cpaper-meta { font-size: 13.5px; color: var(--ink-soft); margin-top: 5px; }
 .cpaper-methods { margin-top: 9px; font-size: 13.5px; line-height: 1.5; color: var(--ink-soft); max-width: 58ch; }
+.cpaper-methods strong { font-weight: 500; }
 .methods-tag { display: inline-block; margin-right: 8px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); vertical-align: 1px; }
 .cpaper-pdf { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; font-family: var(--font-mono); font-size: 12.5px; letter-spacing: .04em; color: color-mix(in oklab, var(--accent) 72%, var(--ink)); }
 .cpaper-pdf:hover .arr { transform: translateY(2px); }
