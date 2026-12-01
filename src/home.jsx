@@ -110,7 +110,9 @@ export default function Home({ scrollTo, showBadge }) {
                 human-in-the-loop evaluation infrastructure that surfaced critical failure modes
                 and informed model improvements. I do this end to end and build the systems
                 myself, from the data and metric pipelines to the LLM-as-a-judge graders and
-                evaluation frameworks, not just the analysis on top.
+                evaluation frameworks, not just the analysis on top. I also run the
+                programs behind them: scoping, quality standards, cross-team alignment, and
+                launch recommendations.
               </p>
               <p className="hero-bio">
                 To see how I build end-to-end, check out my ML + computer vision project: a system that extracts and matches lipstick shades across brands.
